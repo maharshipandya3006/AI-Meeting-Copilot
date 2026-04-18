@@ -1,4 +1,4 @@
-# TwinMind — Live Suggestions
+# AI Meeting Copilot
 
 A web app that listens to live audio, transcribes it in real-time, and surfaces contextually smart suggestions every 30 seconds while you're in a meeting.
 
